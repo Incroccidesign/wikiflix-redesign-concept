@@ -1,0 +1,21 @@
+export const durationOverrides = {
+  "a-trip-to-the-moon": 13,
+  "battleship-potemkin": 75,
+  "christmas-comes-but-once-a-year": 8,
+  "flowers-and-trees": 8,
+  "l-inferno": 68,
+  "la-souriante-madame-beudet": 38,
+  "metropolis": 153,
+  "night-of-the-living-dead": 96,
+  "nosferatu": 94,
+  "poor-cinderella": 11,
+  "sita-sings-the-blues": 82,
+  "steamboat-willie": 8,
+  "the-adventures-of-prince-achmed": 66,
+  "the-bigamist": 80,
+  "the-cabinet-of-dr-caligari": 67,
+  "the-great-train-robbery": 12,
+  "the-hitch-hiker": 71,
+  "the-snow-queen": 64,
+  "un-chien-andalou": 16
+} as const;

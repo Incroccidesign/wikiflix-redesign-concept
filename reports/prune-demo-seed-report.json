@@ -1,0 +1,251 @@
+{
+  "generated_at": "2026-05-05T00:00:00+02:00",
+  "source_file": "enrichment-report.demo.json",
+  "total_input_rows": 136,
+  "total_output_rows": 101,
+  "removed_total": 35,
+  "removed_skipped": 32,
+  "removed_failed": 1,
+  "removed_manual_caution": 2,
+  "low_score_review": [
+    {
+      "slug": "let-s-go-collegiate",
+      "title": "Let's Go Collegiate",
+      "qid": "Q6531814",
+      "score": 68
+    },
+    {
+      "slug": "let-s-join-joanie",
+      "title": "Let's Join Joanie",
+      "qid": "Q6532459",
+      "score": 68
+    },
+    {
+      "slug": "a-ride-for-cinderella",
+      "title": "A Ride for Cinderella",
+      "qid": "Q4659222",
+      "score": 65
+    },
+    {
+      "slug": "destination-earth",
+      "title": "Destination Earth",
+      "qid": "Q5265125",
+      "score": 65
+    }
+  ],
+  "removed": [
+    {
+      "slug": "black-americana-1",
+      "title": "Black Americana 1",
+      "status": "skipped",
+      "reason": "skipped_no_wikidata_match"
+    },
+    {
+      "slug": "black-americana-2",
+      "title": "Black Americana 2",
+      "status": "skipped",
+      "reason": "skipped_no_wikidata_match"
+    },
+    {
+      "slug": "black-tights",
+      "title": "Black Tights",
+      "status": "skipped",
+      "reason": "skipped_no_wikidata_match"
+    },
+    {
+      "slug": "breakfast-in-hollywood",
+      "title": "Breakfast in Hollywood",
+      "status": "skipped",
+      "reason": "skipped_no_wikidata_match"
+    },
+    {
+      "slug": "cry-of-the-innocent",
+      "title": "Cry of the Innocent",
+      "status": "skipped",
+      "reason": "skipped_no_wikidata_match"
+    },
+    {
+      "slug": "curse-of-demon-mountain",
+      "title": "Curse of Demon Mountain",
+      "status": "skipped",
+      "reason": "skipped_no_wikidata_match"
+    },
+    {
+      "slug": "day-of-the-wolves",
+      "title": "Day of the Wolves",
+      "status": "skipped",
+      "reason": "skipped_no_wikidata_match"
+    },
+    {
+      "slug": "deep-red",
+      "title": "Deep Red",
+      "status": "skipped",
+      "reason": "skipped_no_wikidata_match"
+    },
+    {
+      "slug": "fiesta",
+      "title": "Fiesta",
+      "status": "skipped",
+      "reason": "skipped_no_wikidata_match"
+    },
+    {
+      "slug": "hercules-and-the-masked-rider",
+      "title": "Hercules and the Masked Rider",
+      "status": "skipped",
+      "reason": "skipped_no_wikidata_match"
+    },
+    {
+      "slug": "jack-and-the-beanstalk",
+      "title": "Jack and the Beanstalk",
+      "status": "skipped",
+      "reason": "skipped_no_wikidata_match"
+    },
+    {
+      "slug": "jane-eyre",
+      "title": "Jane Eyre",
+      "status": "skipped",
+      "reason": "skipped_no_wikidata_match"
+    },
+    {
+      "slug": "kid-vengeance",
+      "title": "Kid Vengeance",
+      "status": "skipped",
+      "reason": "skipped_no_wikidata_match"
+    },
+    {
+      "slug": "killer-of-snakes-fox-of-shaolin",
+      "title": "Killer of Snakes / Fox of Shaolin",
+      "status": "skipped",
+      "reason": "skipped_no_wikidata_match"
+    },
+    {
+      "slug": "kung-fu-arts",
+      "title": "Kung Fu Arts",
+      "status": "skipped",
+      "reason": "skipped_no_wikidata_match"
+    },
+    {
+      "slug": "last-of-the-mohicans",
+      "title": "Last of the Mohicans",
+      "status": "skipped",
+      "reason": "skipped_no_wikidata_match"
+    },
+    {
+      "slug": "let-s-get-tough",
+      "title": "Let's Get Tough",
+      "status": "skipped",
+      "reason": "skipped_no_wikidata_match"
+    },
+    {
+      "slug": "li-l-abner",
+      "title": "Li'l Abner",
+      "status": "skipped",
+      "reason": "skipped_no_wikidata_match"
+    },
+    {
+      "slug": "lost-jungle",
+      "title": "Lost Jungle",
+      "status": "skipped",
+      "reason": "skipped_no_wikidata_match"
+    },
+    {
+      "slug": "malice-in-the-palace",
+      "title": "Malice in the Palace",
+      "status": "skipped",
+      "reason": "skipped_no_wikidata_match"
+    },
+    {
+      "slug": "man-of-the-frontier",
+      "title": "Man of the Frontier",
+      "status": "skipped",
+      "reason": "skipped_no_wikidata_match"
+    },
+    {
+      "slug": "managed-money",
+      "title": "Managed Money",
+      "status": "skipped",
+      "reason": "skipped_no_wikidata_match"
+    },
+    {
+      "slug": "manhunt",
+      "title": "Manhunt",
+      "status": "skipped",
+      "reason": "skipped_no_wikidata_match"
+    },
+    {
+      "slug": "millions",
+      "title": "Millions",
+      "status": "skipped",
+      "reason": "skipped_no_wikidata_match"
+    },
+    {
+      "slug": "minstrel-man",
+      "title": "Minstrel Man",
+      "status": "skipped",
+      "reason": "skipped_no_wikidata_match"
+    },
+    {
+      "slug": "mr-imperium",
+      "title": "Mr. Imperium",
+      "status": "skipped",
+      "reason": "skipped_no_wikidata_match"
+    },
+    {
+      "slug": "mr-piper-ali-baba",
+      "title": "Mr. Piper: Ali Baba",
+      "status": "skipped",
+      "reason": "skipped_no_wikidata_match"
+    },
+    {
+      "slug": "mr-piper-brave-molly",
+      "title": "Mr. Piper: Brave Molly",
+      "status": "skipped",
+      "reason": "skipped_no_wikidata_match"
+    },
+    {
+      "slug": "mr-piper-hasty-and-the-princess",
+      "title": "Mr. Piper: Hasty and the Princess",
+      "status": "skipped",
+      "reason": "skipped_no_wikidata_match"
+    },
+    {
+      "slug": "mr-piper-the-kindhearted-girl",
+      "title": "Mr. Piper: The Kindhearted Girl",
+      "status": "skipped",
+      "reason": "skipped_no_wikidata_match"
+    },
+    {
+      "slug": "mr-piper-the-magic-horn",
+      "title": "Mr. Piper: The Magic Horn",
+      "status": "skipped",
+      "reason": "skipped_no_wikidata_match"
+    },
+    {
+      "slug": "mr-piper-the-proud-princess",
+      "title": "Mr. Piper: The Proud Princess",
+      "status": "skipped",
+      "reason": "skipped_no_wikidata_match"
+    },
+    {
+      "slug": "le-clan-des-siciliens",
+      "title": "Le clan des siciliens",
+      "status": "enriched",
+      "qid": "Q1192783",
+      "reason": "manual_caution_recent_or_commercial_rights"
+    },
+    {
+      "slug": "citizenfour",
+      "title": "Citizenfour",
+      "status": "enriched",
+      "qid": "Q18218448",
+      "reason": "manual_caution_recent_or_commercial_rights"
+    },
+    {
+      "slug": "moscow-cassiopeia",
+      "title": "Moscow-Cassiopeia",
+      "status": "failed",
+      "qid": "Q251585",
+      "reason": "failed_fetch_or_api_error"
+    }
+  ]
+}

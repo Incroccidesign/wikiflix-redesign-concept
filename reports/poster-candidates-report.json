@@ -1,0 +1,401 @@
+{
+  "generated_at": "2026-05-06T15:24:43.076Z",
+  "options": {
+    "delayMs": 4000,
+    "dryRun": false,
+    "limit": 25,
+    "onlyMissing": true,
+    "slugs": [
+      "billy-the-kid-returns",
+      "black-americana-1"
+    ]
+  },
+  "summary": {
+    "total_films_in_dataset": 137,
+    "analyzed": 17,
+    "skipped_already_has_image": 0,
+    "candidates_found": 2,
+    "candidates_suggested": 2,
+    "ambiguous": 1,
+    "no_candidate_found": 13,
+    "errors": 1
+  },
+  "films": [
+    {
+      "slug": "a-little-soap-and-water",
+      "title": "A Little Soap and Water",
+      "year": 1935,
+      "wikidata_id": "Q4657864",
+      "status": "no_candidate_found",
+      "suggested_candidate": null,
+      "candidates": []
+    },
+    {
+      "slug": "a-ride-for-cinderella",
+      "title": "A Ride for Cinderella",
+      "year": 1937,
+      "wikidata_id": "Q4659222",
+      "status": "no_candidate_found",
+      "suggested_candidate": null,
+      "candidates": []
+    },
+    {
+      "slug": "baby-be-good",
+      "title": "Baby Be Good",
+      "year": 1935,
+      "wikidata_id": "Q4838194",
+      "status": "candidate_found",
+      "suggested_candidate": {
+        "title": "BabyDollPoster.jpg",
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:BabyDollPoster.jpg",
+        "direct_image_url": "https://upload.wikimedia.org/wikipedia/commons/6/69/BabyDollPoster.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "license_url": null,
+        "usage_terms": "Public domain",
+        "attribution": "Bill Gold — http://www.movieposter.com/posters/archive/main/16/MPW-8308",
+        "source": "http://www.movieposter.com/posters/archive/main/16/MPW-8308",
+        "width": 273,
+        "height": 424,
+        "mime": "image/jpeg",
+        "confidence": 0.48000000000000004,
+        "reasons": [
+          "Title match is weak or partial",
+          "Candidate title suggests poster or still material",
+          "License appears reusable",
+          "Candidate is an image file",
+          "Vertical composition is poster-like",
+          "Resolution is relatively low"
+        ],
+        "review_required": true,
+        "poster_needs_review": true,
+        "rights_needs_manual_review": true
+      },
+      "candidates": [
+        {
+          "title": "BabyDollPoster.jpg",
+          "file_page_url": "https://commons.wikimedia.org/wiki/File:BabyDollPoster.jpg",
+          "direct_image_url": "https://upload.wikimedia.org/wikipedia/commons/6/69/BabyDollPoster.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "license": "Public domain",
+          "license_url": null,
+          "usage_terms": "Public domain",
+          "attribution": "Bill Gold — http://www.movieposter.com/posters/archive/main/16/MPW-8308",
+          "source": "http://www.movieposter.com/posters/archive/main/16/MPW-8308",
+          "width": 273,
+          "height": 424,
+          "mime": "image/jpeg",
+          "confidence": 0.48000000000000004,
+          "reasons": [
+            "Title match is weak or partial",
+            "Candidate title suggests poster or still material",
+            "License appears reusable",
+            "Candidate is an image file",
+            "Vertical composition is poster-like",
+            "Resolution is relatively low"
+          ],
+          "review_required": true,
+          "poster_needs_review": true,
+          "rights_needs_manual_review": true
+        }
+      ]
+    },
+    {
+      "slug": "betty-boop-and-grampy",
+      "title": "Betty Boop and Grampy",
+      "year": 1935,
+      "wikidata_id": "Q4898749",
+      "status": "no_candidate_found",
+      "suggested_candidate": null,
+      "candidates": []
+    },
+    {
+      "slug": "betty-boop-s-crazy-inventions",
+      "title": "Betty Boop's Crazy Inventions",
+      "year": 1933,
+      "wikidata_id": "Q4898731",
+      "status": "no_candidate_found",
+      "suggested_candidate": null,
+      "candidates": []
+    },
+    {
+      "slug": "betty-boop-s-ker-choo",
+      "title": "Betty Boop's Ker-Choo",
+      "year": 1933,
+      "wikidata_id": "Q4898735",
+      "status": "no_candidate_found",
+      "suggested_candidate": null,
+      "candidates": []
+    },
+    {
+      "slug": "betty-boop-s-museum",
+      "title": "Betty Boop's Museum",
+      "year": 1932,
+      "wikidata_id": "Q4898740",
+      "status": "no_candidate_found",
+      "suggested_candidate": null,
+      "candidates": []
+    },
+    {
+      "slug": "betty-boop-s-rise-to-fame",
+      "title": "Betty Boop's Rise to Fame",
+      "year": 1934,
+      "wikidata_id": "Q4898744",
+      "status": "no_candidate_found",
+      "suggested_candidate": null,
+      "candidates": []
+    },
+    {
+      "slug": "betty-boop-with-henry-the-funniest-living-american",
+      "title": "Betty Boop with Henry, the Funniest Living American",
+      "year": 1935,
+      "wikidata_id": "Q4898754",
+      "status": "no_candidate_found",
+      "suggested_candidate": null,
+      "candidates": []
+    },
+    {
+      "slug": "betty-in-blunderland",
+      "title": "Betty in Blunderland",
+      "year": 1934,
+      "wikidata_id": "Q4899029",
+      "status": "no_candidate_found",
+      "suggested_candidate": null,
+      "candidates": []
+    },
+    {
+      "slug": "billy-the-kid-returns",
+      "title": "Billy the Kid Returns",
+      "year": 1938,
+      "wikidata_id": "Q4913531",
+      "status": "no_candidate_found",
+      "suggested_candidate": null,
+      "candidates": []
+    },
+    {
+      "slug": "black-americana-1",
+      "title": "Black Americana 1",
+      "year": null,
+      "wikidata_id": null,
+      "status": "candidate_found",
+      "suggested_candidate": {
+        "title": "1899 poster of Mme. M. Sissieretta Jones.jpg",
+        "file_page_url": "https://commons.wikimedia.org/wiki/File:1899_poster_of_Mme._M._Sissieretta_Jones.jpg",
+        "direct_image_url": "https://upload.wikimedia.org/wikipedia/commons/8/81/1899_poster_of_Mme._M._Sissieretta_Jones.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "license_url": null,
+        "usage_terms": "Public domain",
+        "attribution": "Adam Cuerden — This image  is available from the United States  Library of Congress 's  Prints and Photographs division   under the digital ID  var.1857 .  This tag does not indicate the copyright status of the attached work.  A normal  copyright tag  is still required.   See  Commons:Licensing .",
+        "source": "This image  is available from the United States  Library of Congress 's  Prints and Photographs division   under the digital ID  var.1857 .  This tag does not indicate the copyright status of the attached work.  A normal  copyright tag  is still required.   See  Commons:Licensing .",
+        "width": 7728,
+        "height": 11848,
+        "mime": "image/jpeg",
+        "confidence": 0.64,
+        "reasons": [
+          "Title match is weak or partial",
+          "Candidate title suggests poster or still material",
+          "License appears reusable",
+          "Candidate is an image file",
+          "Vertical composition is poster-like",
+          "Resolution is reasonably high"
+        ],
+        "review_required": true,
+        "poster_needs_review": true,
+        "rights_needs_manual_review": true
+      },
+      "candidates": [
+        {
+          "title": "1899 poster of Mme. M. Sissieretta Jones.jpg",
+          "file_page_url": "https://commons.wikimedia.org/wiki/File:1899_poster_of_Mme._M._Sissieretta_Jones.jpg",
+          "direct_image_url": "https://upload.wikimedia.org/wikipedia/commons/8/81/1899_poster_of_Mme._M._Sissieretta_Jones.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "license": "Public domain",
+          "license_url": null,
+          "usage_terms": "Public domain",
+          "attribution": "Adam Cuerden — This image  is available from the United States  Library of Congress 's  Prints and Photographs division   under the digital ID  var.1857 .  This tag does not indicate the copyright status of the attached work.  A normal  copyright tag  is still required.   See  Commons:Licensing .",
+          "source": "This image  is available from the United States  Library of Congress 's  Prints and Photographs division   under the digital ID  var.1857 .  This tag does not indicate the copyright status of the attached work.  A normal  copyright tag  is still required.   See  Commons:Licensing .",
+          "width": 7728,
+          "height": 11848,
+          "mime": "image/jpeg",
+          "confidence": 0.64,
+          "reasons": [
+            "Title match is weak or partial",
+            "Candidate title suggests poster or still material",
+            "License appears reusable",
+            "Candidate is an image file",
+            "Vertical composition is poster-like",
+            "Resolution is reasonably high"
+          ],
+          "review_required": true,
+          "poster_needs_review": true,
+          "rights_needs_manual_review": true
+        }
+      ]
+    },
+    {
+      "slug": "christmas-comes-but-once-a-year",
+      "title": "Christmas Comes But Once a Year",
+      "year": 1936,
+      "wikidata_id": "Q5111321",
+      "status": "no_candidate_found",
+      "suggested_candidate": null,
+      "candidates": []
+    },
+    {
+      "slug": "confidence",
+      "title": "Confidence",
+      "year": 1933,
+      "wikidata_id": "Q5160073",
+      "status": "no_candidate_found",
+      "suggested_candidate": null,
+      "candidates": []
+    },
+    {
+      "slug": "destination-earth",
+      "title": "Destination Earth",
+      "year": 1956,
+      "wikidata_id": "Q5265125",
+      "status": "no_candidate_found",
+      "suggested_candidate": null,
+      "candidates": []
+    },
+    {
+      "slug": "fright-to-the-finish",
+      "title": "Fright to the Finish",
+      "year": 1954,
+      "wikidata_id": "Q5504504",
+      "status": "error",
+      "suggested_candidate": null,
+      "candidates": [],
+      "error": "fetch failed"
+    },
+    {
+      "slug": "metropolis",
+      "title": "Metropolis",
+      "year": 1927,
+      "wikidata_id": "Q192760",
+      "status": "ambiguous_candidates",
+      "suggested_candidate": null,
+      "candidates": [
+        {
+          "title": "Boris Bilinski (1900-1948) Plakat für den Film Metropolis (1).jpg",
+          "file_page_url": "https://commons.wikimedia.org/wiki/File:Boris_Bilinski_(1900-1948)_Plakat_f%C3%BCr_den_Film_Metropolis_(1).jpg",
+          "direct_image_url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Boris_Bilinski_%281900-1948%29_Plakat_f%C3%BCr_den_Film_Metropolis_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "license": "Public domain",
+          "license_url": null,
+          "usage_terms": "Public domain",
+          "attribution": "Boris Bilinsky — https://www.pinterest.es/pin/437764026261712237/",
+          "source": "https://www.pinterest.es/pin/437764026261712237/",
+          "width": 1008,
+          "height": 1328,
+          "mime": "image/jpeg",
+          "confidence": 0.8599999999999999,
+          "reasons": [
+            "Filename or file page contains the film title",
+            "License appears reusable",
+            "Candidate is an image file",
+            "Vertical composition is poster-like",
+            "Resolution is reasonably high"
+          ],
+          "review_required": true,
+          "poster_needs_review": true,
+          "rights_needs_manual_review": true
+        },
+        {
+          "title": "Boris Bilinski (1900-1948) Plakat für den Film Metropolis (3).jpg",
+          "file_page_url": "https://commons.wikimedia.org/wiki/File:Boris_Bilinski_(1900-1948)_Plakat_f%C3%BCr_den_Film_Metropolis_(3).jpg",
+          "direct_image_url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Boris_Bilinski_%281900-1948%29_Plakat_f%C3%BCr_den_Film_Metropolis_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "license": "Public domain",
+          "license_url": null,
+          "usage_terms": "Public domain",
+          "attribution": "Boris Konstantinovitch Bilinsky (1900–1948) — https://mubi.com/notebook/posts/movie-poster-of-the-week-metropolis-and-the-posters-of-boris-bilinsky",
+          "source": "https://mubi.com/notebook/posts/movie-poster-of-the-week-metropolis-and-the-posters-of-boris-bilinsky",
+          "width": 896,
+          "height": 1294,
+          "mime": "image/jpeg",
+          "confidence": 0.8599999999999999,
+          "reasons": [
+            "Filename or file page contains the film title",
+            "License appears reusable",
+            "Candidate is an image file",
+            "Vertical composition is poster-like",
+            "Resolution is reasonably high"
+          ],
+          "review_required": true,
+          "poster_needs_review": true,
+          "rights_needs_manual_review": true
+        },
+        {
+          "title": "Boris Bilinski - Filmplakat für Metropolis restored.jpg",
+          "file_page_url": "https://commons.wikimedia.org/wiki/File:Boris_Bilinski_-_Filmplakat_f%C3%BCr_Metropolis_restored.jpg",
+          "direct_image_url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Boris_Bilinski_-_Filmplakat_f%C3%BCr_Metropolis_restored.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "license": "Public domain",
+          "license_url": null,
+          "usage_terms": "Public domain",
+          "attribution": "Boris Bilinsky — This file was derived from:   Boris Bilinski - Filmplakat für Metropolis.jpg",
+          "source": "This file was derived from:   Boris Bilinski - Filmplakat für Metropolis.jpg",
+          "width": 1488,
+          "height": 2000,
+          "mime": "image/jpeg",
+          "confidence": 0.8599999999999999,
+          "reasons": [
+            "Filename or file page contains the film title",
+            "License appears reusable",
+            "Candidate is an image file",
+            "Vertical composition is poster-like",
+            "Resolution is reasonably high"
+          ],
+          "review_required": true,
+          "poster_needs_review": true,
+          "rights_needs_manual_review": true
+        },
+        {
+          "title": "Metropolis (1926 US ad sheet - Paramount).jpg",
+          "file_page_url": "https://commons.wikimedia.org/wiki/File:Metropolis_(1926_US_ad_sheet_-_Paramount).jpg",
+          "direct_image_url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Metropolis_%281926_US_ad_sheet_-_Paramount%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "license": "Public domain",
+          "license_url": null,
+          "usage_terms": "Public domain",
+          "attribution": "Produced and distributed by Paramount Pictures. Illustrated and signed (at left, close to the bottom) by \"Cabliky\" (same name used at  Ciné-Ressources , a French website of bibliographic information related to film). — * Original source : published in the \"15th Birthday Group\"  Paramount Exhibitor Book , which displayed ads for upcoming films for 1926–27.\n   Instant source : Scan via  Heritage Auctions . Cropped from the original image.",
+          "source": "* Original source : published in the \"15th Birthday Group\"  Paramount Exhibitor Book , which displayed ads for upcoming films for 1926–27.\n   Instant source : Scan via  Heritage Auctions . Cropped from the original image.",
+          "width": 1295,
+          "height": 1820,
+          "mime": "image/jpeg",
+          "confidence": 0.8599999999999999,
+          "reasons": [
+            "Filename or file page contains the film title",
+            "License appears reusable",
+            "Candidate is an image file",
+            "Vertical composition is poster-like",
+            "Resolution is reasonably high"
+          ],
+          "review_required": true,
+          "poster_needs_review": true,
+          "rights_needs_manual_review": true
+        },
+        {
+          "title": "1927 Boris Bilinski (1900-1948) Plakat für den Film Metropolis, Staatliche Museen zu Berlin.jpg",
+          "file_page_url": "https://commons.wikimedia.org/wiki/File:1927_Boris_Bilinski_(1900-1948)_Plakat_f%C3%BCr_den_Film_Metropolis,_Staatliche_Museen_zu_Berlin.jpg",
+          "direct_image_url": "https://upload.wikimedia.org/wikipedia/commons/7/78/1927_Boris_Bilinski_%281900-1948%29_Plakat_f%C3%BCr_den_Film_Metropolis%2C_Staatliche_Museen_zu_Berlin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "license": "Public domain",
+          "license_url": null,
+          "usage_terms": "Public domain",
+          "attribution": "Boris Konstantinovitch Bilinsky (1900–1948) — Unknown source Unknown source",
+          "source": "Unknown source Unknown source",
+          "width": 1460,
+          "height": 1080,
+          "mime": "image/jpeg",
+          "confidence": 0.78,
+          "reasons": [
+            "Filename or file page contains the film title",
+            "Candidate references the release year",
+            "License appears reusable",
+            "Candidate is an image file",
+            "Landscape aspect is less poster-like",
+            "Resolution is reasonably high"
+          ],
+          "review_required": true,
+          "poster_needs_review": true,
+          "rights_needs_manual_review": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,14 +1,14 @@
 # Wikiflix Redesign Concept
 
-Wikiflix Redesign Concept is an open-source interface and UX redesign for discovering public-domain and openly accessible films from world cinema.
+Wikiflix Redesign Concept is an open-source UX and interface redesign for discovering public-domain and openly accessible films from world cinema.
 
-The project explores how an open film catalogue can offer a clearer, more accessible and more structured experience through improved navigation, metadata-based search, visual browsing sections and a more transparent film loading workflow.
+The project explores how an open film catalogue can become clearer, more navigable and more legible through improved information architecture, metadata-based discovery, visual browsing sections and a more transparent film contribution workflow.
 
 ## Project goals
 
-- Redesign the Wikiflix interface and user experience with a clearer and more immersive structure.
+- Redesign the Wikiflix browsing experience with a clearer and more immersive structure.
 - Improve film discovery through collections, filters, visual navigation and metadata-based search.
-- Make the film loading process clearer, helping users understand how new films are added and managed.
+- Clarify how films are added, connected to sources and managed in the catalogue.
 - Build a more flexible frontend and dataset structure for future enrichment.
 - Explore public-domain and openly accessible cinema as a cultural resource.
 - Use public and open data sources responsibly.
@@ -17,23 +17,31 @@ The project explores how an open film catalogue can offer a clearer, more access
 
 This repository is a redesign concept and experimental frontend prototype.
 
-The project is currently under development and may include incomplete data, placeholder content, provisional images or manually reviewed metadata.
+It is currently under development and may include incomplete data, provisional images, placeholder content and manually reviewed metadata.
 
 ## Features
 
-The redesign may include:
+The current prototype includes or explores:
 
-- Film browsing by collection, period, country, genre or theme.
+- Film browsing by collection, period, country, genre and theme.
 - Search and filtering tools.
-- Visual sections for exploring films across time and places.
+- Visual sections for exploring films across time, places and movements.
 - Metadata-based navigation.
-- Improved film loading workflow for adding and managing new films.
+- An improved contribution workflow for adding and managing film sources.
 - A flexible dataset structure for future expansion.
-- A clearer user experience for exploring, filtering and understanding the catalogue.
+- A clearer experience for exploring, filtering and understanding the catalogue.
+
+## Tech stack
+
+- Next.js
+- React
+- Tailwind CSS
+- Local demo seed data
+- Optional Supabase integration for data-backed workflows
 
 ## Data and sources
 
-The project may use or reference publicly available information from sources such as:
+The project uses or references publicly available information from sources such as:
 
 - Wikidata
 - Wikipedia
@@ -41,11 +49,11 @@ The project may use or reference publicly available information from sources suc
 - Internet Archive
 - Public-domain film archives
 
-All external content should be reviewed before publication or reuse. Rights, licenses and attribution requirements may vary depending on the source.
+Source data should be reviewed before production use or redistribution. Rights, licenses and attribution requirements may vary depending on the source.
 
 ## Images and media
 
-Film posters, stills, thumbnails and other visual assets are included only when they are believed to be publicly available, openly licensed or suitable for design and prototyping purposes.
+Film posters, stills, thumbnails and other visual assets are included only when they are considered publicly available, openly licensed or appropriate for design and prototyping purposes.
 
 Some visual assets may be temporary placeholders.
 
@@ -67,7 +75,7 @@ Third-party content, images, film metadata, posters, stills and media assets are
 
 This project is an independent redesign concept and is not affiliated with, endorsed by or officially connected to any existing platform, archive, institution or rights holder unless explicitly stated.
 
-The aim of the project is educational, cultural and experimental.
+The project is intended for cultural, educational and experimental purposes.
 
 ## Author
 
