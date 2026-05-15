@@ -181,23 +181,19 @@ Read first:
 - `components/Catalogue.tsx`
 - `public/navigation/...`
 
-## Thumbnail source workflow
+## Thumbnail workflow
 
-`Thumbnail_Verticale/` is the working folder for source assets used to build thematic card images.
+The thematic card assets used by the UI live in:
 
-Important file:
+- `public/navigation/decades/`
+- `public/navigation/places/`
+- `public/navigation/movements/`
 
-- `Thumbnail_Verticale/Thumbnail _Thematic_Cards.psd`
+When replacing or adding a thematic image:
 
-This PSD should be treated as the editable master for the thematic card mask/layout.
-
-Recommended workflow:
-
-1. edit or export the new image from the PSD
-2. place the exported image in `Thumbnail_Verticale/`
-3. move the final asset into the correct `public/navigation/...` folder
-4. update the mapping in `lib/catalogue-config.ts`
-5. if the section is manually ordered, verify `components/Catalogue.tsx`
+1. add the final exported asset to the correct `public/navigation/...` folder
+2. update the image mapping in `lib/catalogue-config.ts`
+3. if the section is manually ordered, verify `components/Catalogue.tsx`
 
 ## Files worth reading first
 
@@ -228,7 +224,6 @@ These should not be removed casually:
 
 - `data/wikistream/`
 - `public/navigation/`
-- `Thumbnail_Verticale/Thumbnail _Thematic_Cards.psd`
 - `lib/generated-runtime.ts`
 - `scripts/build-wikistream-runtime-data.ts`
 

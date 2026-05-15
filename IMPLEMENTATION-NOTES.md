@@ -93,25 +93,17 @@ This is not a bug. It is part of the product direction of the demo.
 
 ## Thumbnail workflow
 
-The thematic image cards depend on a manual asset workflow.
+The thematic image cards depend on curated static assets in:
 
-Source working folder:
-
-- `Thumbnail_Verticale/`
-
-Important source asset:
-
-- `Thumbnail_Verticale/Thumbnail _Thematic_Cards.psd`
-
-This PSD should remain in the repo as the editable source for future thematic card exports.
+- `public/navigation/decades/`
+- `public/navigation/places/`
+- `public/navigation/movements/`
 
 When adding or replacing a thematic card image:
 
-1. update/export from the PSD
-2. place the exported asset temporarily in `Thumbnail_Verticale/`
-3. move the final file into `public/navigation/decades/`, `public/navigation/places/`, or `public/navigation/movements/`
-4. update the matching map in `lib/catalogue-config.ts`
-5. if the section is curated, confirm its visual/order logic in `components/Catalogue.tsx`
+1. place the final exported file into the appropriate `public/navigation/...` folder
+2. update the matching map in `lib/catalogue-config.ts`
+3. if the section is curated, confirm its visual/order logic in `components/Catalogue.tsx`
 
 ## Search and filter strategy
 
@@ -221,7 +213,6 @@ If someone continues this project, the best path is:
 
 - `data/wikistream/`
 - `public/navigation/`
-- `Thumbnail_Verticale/Thumbnail _Thematic_Cards.psd`
 - `lib/generated-runtime.ts`
 - `scripts/build-wikistream-runtime-data.ts`
 

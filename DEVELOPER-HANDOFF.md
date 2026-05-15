@@ -107,20 +107,17 @@ Then review the generated changes before committing.
 
 ## Thematic image workflow
 
-Working folder:
+Final thematic assets live in:
 
-- `Thumbnail_Verticale/`
-
-Editable source:
-
-- `Thumbnail_Verticale/Thumbnail _Thematic_Cards.psd`
+- `public/navigation/decades/`
+- `public/navigation/places/`
+- `public/navigation/movements/`
 
 Workflow:
 
-1. edit/export from the PSD
-2. move final assets into `public/navigation/...`
-3. update mappings in `lib/catalogue-config.ts`
-4. if ordering is curated, verify `components/Catalogue.tsx`
+1. add or replace the final exported asset in the right `public/navigation/...` folder
+2. update mappings in `lib/catalogue-config.ts`
+3. if ordering is curated, verify `components/Catalogue.tsx`
 
 ## Areas to touch carefully
 
@@ -169,4 +166,3 @@ Do not delete casually:
 
 - `data/wikistream/`
 - `public/navigation/`
-- `Thumbnail_Verticale/Thumbnail _Thematic_Cards.psd`
